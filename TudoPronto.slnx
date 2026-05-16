@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="backend/src/TudoPronto.Api/TudoPronto.Api.csproj" />
+    <Project Path="backend/src/TudoPronto.Application/TudoPronto.Application.csproj" />
+    <Project Path="backend/src/TudoPronto.Domain/TudoPronto.Domain.csproj" />
+    <Project Path="backend/src/TudoPronto.Infrastructure/TudoPronto.Infrastructure.csproj" />
+  </Folder>
+</Solution>
